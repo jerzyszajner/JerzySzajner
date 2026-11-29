@@ -14,7 +14,7 @@ If you have an interesting project or want to chat about coding - I'm open!
 
 ## My Projects 🚀
 
-- [Lift Log: React + TypeScript + Firebase(https://my-lift-log-app.netlify.app/)]
+- [Lift Log: React + TypeScript + Firebase](https://my-lift-log-app.netlify.app/)
 - [Tiny Steps: React + TypeScript + Firebase](https://tiny-steps-app.netlify.app/)
 - [One Stop Shop - React](https://one-stop-shop-react.netlify.app/)
 - [Property Listing - React + TypeScript](https://property-listing-react.netlify.app/)
